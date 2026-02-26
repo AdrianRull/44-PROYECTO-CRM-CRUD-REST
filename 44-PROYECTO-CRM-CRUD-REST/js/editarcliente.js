@@ -39,7 +39,7 @@ import {mostrarAlerta, validar} from './funciones.js';
             email: emailInput.value, //   const emailInput = document.querySelector('#email');
             telefono: telefonoInput.value,
             empresa: empresaInput.value,
-            id: parseInt(idInput.value)
+            id: idInput.value
         }
 
         if(validar(cliente)) { 
